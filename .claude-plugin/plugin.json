@@ -18,5 +18,9 @@
     "ai-chat-archive"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://clozett.app/privacy"
+  "privacyPolicyUrl": "https://clozett.app/privacy",
+  "repository": "https://github.com/indigowolfllc/clozett-claude-plugin",
+  "supportUrl": "https://clozett.app/contact",
+  "documentationUrl": "https://clozett.app/usermanual",
+  "termsOfServiceUrl": "https://clozett.app/terms"
 }
