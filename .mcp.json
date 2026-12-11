@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clozett": {
+      "type": "http",
+      "url": "https://clozett.app/api/mcp"
+    }
+  }
+}

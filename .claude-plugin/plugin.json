@@ -1,0 +1,22 @@
+{
+  "name": "clozett",
+  "displayName": "CloZett",
+  "version": "1.0.0",
+  "description": "Save, find and reuse links, notes, prompts and AI conversations in your CloZett shelves and drawers, straight from a conversation with Claude.",
+  "author": {
+    "name": "Indigo Wolf LLC",
+    "url": "https://clozett.app"
+  },
+  "homepage": "https://clozett.app/usermanual",
+  "license": "MIT",
+  "keywords": [
+    "bookmarks",
+    "knowledge",
+    "notes",
+    "save",
+    "organize",
+    "ai-chat-archive"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://clozett.app/privacy"
+}
