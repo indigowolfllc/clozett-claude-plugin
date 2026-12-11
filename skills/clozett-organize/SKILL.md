@@ -11,7 +11,7 @@ description: Tidy up the user's CloZett. Use when the user wants to rename or ed
    - Rename or edit an item: `update_item` with `item_id` and the new `title`, `text` or `summary`.
    - Move an item: `update_item` with `item_id` and the target `drawer_id`.
    - New shelf: `create_shelf` (only when the user asks for one). New drawer: `create_drawer` with the `shelf_id`.
-   Pass `confirmed: true` once the user has agreed.
-4. **Report** what changed in one or two lines and offer `open_clozett_page` to view the result.
+   For `update_item` only, `confirmed: true` may be included after the user agrees. Do not pass `confirmed` to `create_shelf` or `create_drawer`. Use only `name` for a new shelf, and `shelf_id` plus `name` for a new drawer.
+4. **Report** only successful changes in one or two lines; identify failed operations separately. Offer `open_clozett_page` to view the result.
 
 Deleting, sharing, publishing, selling and lock settings are done by the user on the CloZett website. If the user asks for one of these, explain where to do it and open the page with `open_clozett_page`.

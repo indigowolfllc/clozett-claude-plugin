@@ -1,7 +1,7 @@
 {
   "name": "clozett",
   "displayName": "CloZett",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save, find and reuse links, notes, prompts and AI conversations in your CloZett shelves and drawers, straight from a conversation with Claude.",
   "author": {
     "name": "Indigo Wolf LLC",

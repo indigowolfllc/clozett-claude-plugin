@@ -8,8 +8,10 @@ Install the plugin, connect the **CloZett** connector and sign in with your CloZ
 
 - "Save this page to my Recipes drawer."
 - "Save a summary of this conversation so I can continue later."
-- "Find the article about home networking I saved last month."
+- "Find the article about home networking I saved."
 - "Move my travel links into a new Trips drawer."
+- "Save this non-secret product model number in my Appliances drawer."
+- "Retrieve my saved template and use it in this draft."
 
 The plugin adds three skills that teach Claude how to use CloZett well:
 
@@ -19,7 +21,7 @@ The plugin adds three skills that teach Claude how to use CloZett well:
 
 ## Data
 
-The plugin itself contains only instructions and a connector reference; it runs no code on your machine. When you ask Claude to save or find something, Claude sends that request (titles, links, text you chose to save, search words) to your own CloZett account through the CloZett connector at `https://clozett.app/api/mcp`, after you sign in. Locked drawers are never returned to Claude. Sharing, publishing, selling and deleting are done by you on the CloZett website.
+The plugin itself contains only instructions and a connector reference; it runs no code on your machine. When you ask Claude to save or find something, Claude sends that request (titles, links, text you chose to save, search words) to your own CloZett account through the CloZett connector at `https://clozett.app/api/mcp`, after you sign in. Locked drawer contents are never returned to Claude. Do not put passwords, PINs, API keys or other secrets into requests to the connector. Search covers the saved library, not the public web; it does not provide an exact date-range filter. Sharing, publishing, selling and deleting are done by you on the CloZett website.
 
 - Website: https://clozett.app
 - User guide: https://clozett.app/usermanual
