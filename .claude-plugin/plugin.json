@@ -1,8 +1,8 @@
 {
   "name": "clozett",
   "displayName": "CloZett",
-  "version": "1.0.1",
-  "description": "Save, find and reuse links, notes, prompts and AI conversations in your CloZett shelves and drawers, straight from a conversation with Claude.",
+  "version": "1.0.2",
+  "description": "Too many bookmarks to find what you need? Want to use an earlier AI answer again? Keep selected links, answers, summaries, notes and prompts in shelves and drawers with CloZett. Search them later and reuse saved information with compatible connected AI assistants.",
   "author": {
     "name": "Indigo Wolf LLC",
     "url": "https://clozett.app"

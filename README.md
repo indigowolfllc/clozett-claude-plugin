@@ -1,14 +1,14 @@
 # CloZett for Claude
 
-Your digital world, organised in one place. CloZett is a personal library for the things you will want again later: web pages, videos, notes, prompts and answers from your AI conversations. This plugin lets you save, find and organise them by simply asking Claude.
+Too many bookmarks to find what you need? Want to use an earlier AI answer again? Keep selected links, answers, summaries, notes and prompts in shelves and drawers with CloZett. Search them later and reuse saved information with compatible connected AI assistants.
 
 ## Use it
 
 Install the plugin, connect the **CloZett** connector and sign in with your CloZett account (OAuth). Then just ask:
 
-- "Save this page to my Recipes drawer."
-- "Save a summary of this conversation so I can continue later."
-- "Find the article about home networking I saved."
+- "Save the key points of this answer so I can use them later."
+- "Find the Kyoto hotel link I saved earlier."
+- "I want to use the hotel notes I saved after researching with another AI."
 - "Move my travel links into a new Trips drawer."
 - "Save this non-secret product model number in my Appliances drawer."
 - "Retrieve my saved template and use it in this draft."
